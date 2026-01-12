@@ -1,14 +1,14 @@
 # Hi, I'm Karthik 👋
 
 I'm an aspiring Frontend Developer who enjoys building things for the web and learning by doing.
-Currently focused on strengthening my fundamentals and creating real-worls projects step by step.
+Currently focused on strengthening my fundamentals and creating real-world projects step by step.
 
 ## What I'm working on 
 -Bulding responsive websites using HTML & CSS.
 
--Learning Javascript deply and applying it in small projects.
+-Learning Javascript deeply and applying it in small projects.
 
--Improving m problrem-solving and clean coding skills.
+-Improving my problem-solving and clean coding skills.
 
 
 ## Tech Stack(CUrrently learning)
