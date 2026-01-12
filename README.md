@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Karthik 👋
 
-<!--
-**kartdevs/kartdevs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Frontend Developer who enjoys building things for the web and learning by doing.
+Currently focused on strengthening my fundamentals and creating real-worls projects step by step.
 
-Here are some ideas to get you started:
+## What I'm working on 
+-Bulding responsive websites using HTML & CSS
+-Learning Javascript deply and applying it in small projects
+-Improving m problrem-solving and clean coding skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Tech Stack(CUrrently learning)
+-HTML
+-CSS3
+-Javascript
+
+## My Goal
+-Become a job-ready as a  Frontend Developer within next 5 months
+-Build a strong project protofolio and stay consistent with Github
+
+## let's connect
+-LinkedIn:(will add soon)
